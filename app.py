@@ -18,6 +18,8 @@ AREA51_MEMBER_IDS = [
     "Joy Adhikary",
     "Ishmoth Ura Nuri",
     "Intishar Ishmam",
+    "Siam",
+    "Shouvik Ghosh",
 ]
 AREA51_MESSAGE_TEXT = "\n Anik bhai sobaire meeting e dakse, Sobai ashen !! :rocket: \n Eta apnader meeting link:https://meet.google.com/eea-ubxh-qfi . \n Join koren, Ami ektu chill kori :sunglasses: "
 AREA51_USER_ID_CACHE = {}
@@ -28,6 +30,8 @@ CATCHUP_MEMBER_IDS = [
     "Intishar Ishmam",
     "Joy Adhikary",
     "Ishmoth Ura Nuri",
+        "Siam",
+    "Shouvik Ghosh",
 ]
 CATCHUP_MESSAGE_TEXT = "আসসালামু আলাইকুম , মুশফিক ভাইয়ের পক্ষ থেকে জানানো যাচ্ছে — সবাই ফ্রি থাকলে ভালো হয়, আর ৩–৫ মিনিট পর উনি একটু catch-up করতে চান। লিংকে join দেন https://meet.google.com/kkh-sxvp-xwy :rocket:"
 CATCHUP_USER_ID_CACHE = {}
